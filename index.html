@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Vlog</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">My<span>Vlog</span></a>
+      <nav class="main-nav">
+        <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="videos.html">Videos</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Welcome to My Vlog</h1>
+      <p>Stories, adventures, and behind-the-scenes moments — all on camera.</p>
+      <a href="videos.html" class="btn btn-primary">Watch Latest Videos</a>
+    </div>
+  </section>
+
+  <!-- Featured Videos -->
+  <section class="section featured">
+    <div class="container">
+      <h2 class="section-title">Latest Videos</h2>
+      <div class="video-grid">
+
+        <article class="video-card">
+          <div class="video-thumb">
+            <iframe
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              title="Video 1"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="video-info">
+            <h3>My First Vlog!</h3>
+            <time datetime="2026-03-20">March 20, 2026</time>
+            <p>The start of something awesome. Come along for the ride.</p>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-thumb">
+            <iframe
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              title="Video 2"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="video-info">
+            <h3>Behind the Scenes</h3>
+            <time datetime="2026-03-15">March 15, 2026</time>
+            <p>A peek at what goes into making these videos.</p>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-thumb">
+            <iframe
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              title="Video 3"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <div class="video-info">
+            <h3>Weekend Adventure</h3>
+            <time datetime="2026-03-10">March 10, 2026</time>
+            <p>Exploring new places and meeting new people.</p>
+          </div>
+        </article>
+
+      </div>
+      <div class="cta-center">
+        <a href="videos.html" class="btn btn-outline">View All Videos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Teaser -->
+  <section class="section about-teaser">
+    <div class="container about-teaser-inner">
+      <img src="images/profile.jpg" alt="Profile photo" class="about-photo" />
+      <div class="about-text">
+        <h2>Hey, I'm [Your Name]</h2>
+        <p>
+          I'm a creator who loves sharing life through the lens. Whether it's
+          travel, food, tech, or everyday adventures — there's always a story
+          worth telling.
+        </p>
+        <a href="about.html" class="btn btn-outline">More About Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 MyVlog. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" aria-label="YouTube">YouTube</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
