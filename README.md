@@ -1,5 +1,7 @@
 # MyVlog — Personal Vlog Website
 
+**Live at:** [heyitsnori.blog](https://heyitsnori.blog)
+
 A clean, responsive vlog website built with vanilla HTML, CSS, and JavaScript.
 
 ## Pages
